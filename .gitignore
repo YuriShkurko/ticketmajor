@@ -1,0 +1,34 @@
+# Private/local notes
+docs/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+frontend/test-results/
+playwright-report/
+frontend/playwright-report/
+test-results/
+
+# Env/local files
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+*.local
+
+# Logs and OS/editor artifacts
+*.log
+.DS_Store

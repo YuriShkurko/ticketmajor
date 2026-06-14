@@ -1,0 +1,29 @@
+[project]
+name = "ticketmajor"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "SQLAlchemy>=2,<3",
+    "psycopg[binary]>=3,<4",
+    "uvicorn[standard]",
+]
+
+[project.optional-dependencies]
+test = [
+    "httpx",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = [
+    "tests",
+]
+pythonpath = [
+    "src",
+]
+markers = [
+    "integration: tests that require external services such as PostgreSQL",
+    "concurrency: tests that exercise concurrent behavior",
+    "e2e: outside-in tests that start real system boundaries",
+]
